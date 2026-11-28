@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) | `166 pts` | `@nreece` |
-| [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding) | `39 pts` | `@PaulHoule` |
-| [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) | `312 pts` | `@ComputedCamp995` |
-| [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) | `266 pts` | `@sheepscreek` |
-| [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) | `414 pts` | `@dr_red_dog` |
+| [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html) | `261 pts` | `@floitsch` |
+| [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | `741 pts` | `@DeepLogin` |
+| [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) | `106 pts` | `@jvanderbot` |
+| [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) | `739 pts` | `@abedelez` |
+| [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) | `47 pts` | `@dboreham` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-11-28 07:29:54 UTC`*
+*Last automated pipeline execution: `2026-11-28 19:53:27 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
