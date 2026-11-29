@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) | `197 pts` | `@ChrisArchitect` |
-| [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) | `20 pts` | `@xenophonf` |
-| [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) | `82 pts` | `@g0xA52A2A` |
-| [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) | `284 pts` | `@p2detar` |
-| [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) | `419 pts` | `@eiiot` |
+| [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) | `257 pts` | `@amaccuish` |
+| [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | `145 pts` | `@hvp1621` |
+| [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | `149 pts` | `@madflojo` |
+| [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) | `97 pts` | `@basilgohar` |
+| [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) | `523 pts` | `@bloopernova` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-11-29 07:02:36 UTC`*
+*Last automated pipeline execution: `2026-11-29 20:21:01 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
