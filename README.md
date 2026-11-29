@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html) | `261 pts` | `@floitsch` |
-| [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | `741 pts` | `@DeepLogin` |
-| [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) | `106 pts` | `@jvanderbot` |
-| [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) | `739 pts` | `@abedelez` |
-| [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) | `47 pts` | `@dboreham` |
+| [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) | `197 pts` | `@ChrisArchitect` |
+| [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) | `20 pts` | `@xenophonf` |
+| [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) | `82 pts` | `@g0xA52A2A` |
+| [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) | `284 pts` | `@p2detar` |
+| [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) | `419 pts` | `@eiiot` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-11-28 19:53:27 UTC`*
+*Last automated pipeline execution: `2026-11-29 07:02:36 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
