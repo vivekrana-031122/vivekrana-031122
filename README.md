@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) | `257 pts` | `@amaccuish` |
-| [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) | `145 pts` | `@hvp1621` |
-| [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) | `149 pts` | `@madflojo` |
-| [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) | `97 pts` | `@basilgohar` |
-| [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) | `523 pts` | `@bloopernova` |
+| [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) | `144 pts` | `@multifasciatus` |
+| [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) | `46 pts` | `@fanf2` |
+| [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | `317 pts` | `@nhatcher` |
+| [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) | `226 pts` | `@mfiguiere` |
+| [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) | `155 pts` | `@illidan1000` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-11-29 20:21:01 UTC`*
+*Last automated pipeline execution: `2026-11-30 07:51:03 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
