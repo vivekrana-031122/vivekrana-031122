@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) | `144 pts` | `@multifasciatus` |
-| [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) | `46 pts` | `@fanf2` |
-| [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | `317 pts` | `@nhatcher` |
-| [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) | `226 pts` | `@mfiguiere` |
-| [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) | `155 pts` | `@illidan1000` |
+| [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe) | `293 pts` | `@nwcs` |
+| [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) | `156 pts` | `@Skrillor` |
+| [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/) | `141 pts` | `@kartik147` |
+| [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) | `301 pts` | `@Vxtzq` |
+| [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) | `514 pts` | `@aklein` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-11-30 07:51:03 UTC`*
+*Last automated pipeline execution: `2026-12-01 01:45:11 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
