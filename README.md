@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe) | `293 pts` | `@nwcs` |
-| [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) | `156 pts` | `@Skrillor` |
-| [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/) | `141 pts` | `@kartik147` |
-| [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) | `301 pts` | `@Vxtzq` |
-| [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) | `514 pts` | `@aklein` |
+| [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) | `124 pts` | `@estebandalelr` |
+| [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | `1500 pts` | `@mtw14` |
+| [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) | `173 pts` | `@iaaan` |
+| [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | `229 pts` | `@gmays` |
+| [OpenMono: The open-source mono font](https://openmono.com/) | `191 pts` | `@hn-aarvin` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-01 01:45:11 UTC`*
+*Last automated pipeline execution: `2026-12-02 10:39:53 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
