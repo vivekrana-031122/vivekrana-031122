@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) | `124 pts` | `@estebandalelr` |
-| [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | `1500 pts` | `@mtw14` |
-| [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) | `173 pts` | `@iaaan` |
-| [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | `229 pts` | `@gmays` |
-| [OpenMono: The open-source mono font](https://openmono.com/) | `191 pts` | `@hn-aarvin` |
+| [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it) | `633 pts` | `@surprisetalk` |
+| [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) | `285 pts` | `@jupenur` |
+| [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) | `14 pts` | `@randycupertino` |
+| [All Software Sucks](https://harmful.cat-v.org/software/) | `63 pts` | `@archargelod` |
+| [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | `2493 pts` | `@intunderflow` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-02 10:39:53 UTC`*
+*Last automated pipeline execution: `2026-12-03 14:56:32 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
