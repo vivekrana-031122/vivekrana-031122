@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it) | `633 pts` | `@surprisetalk` |
-| [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) | `285 pts` | `@jupenur` |
-| [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) | `14 pts` | `@randycupertino` |
-| [All Software Sucks](https://harmful.cat-v.org/software/) | `63 pts` | `@archargelod` |
-| [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | `2493 pts` | `@intunderflow` |
+| [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) | `181 pts` | `@hannob` |
+| [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) | `109 pts` | `@ingve` |
+| [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) | `337 pts` | `@arwt` |
+| [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) | `177 pts` | `@tornikeo` |
+| [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) | `711 pts` | `@ModelForge` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-03 14:56:32 UTC`*
+*Last automated pipeline execution: `2026-12-04 13:21:24 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
