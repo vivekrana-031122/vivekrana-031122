@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | `473 pts` | `@maplet` |
-| [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) | `60 pts` | `@tukHelix` |
-| [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) | `50 pts` | `@zdw` |
-| [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | `163 pts` | `@xhevahir` |
-| [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | `855 pts` | `@cbeuw` |
+| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | `474 pts` | `@aghuang` |
+| [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) | `63 pts` | `@robinpie` |
+| [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) | `441 pts` | `@throw0101d` |
+| [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) | `197 pts` | `@doener` |
+| [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) | `696 pts` | `@DeepLogin` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-05 07:23:00 UTC`*
+*Last automated pipeline execution: `2026-12-05 20:17:36 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
