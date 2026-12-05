@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) | `181 pts` | `@hannob` |
-| [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) | `109 pts` | `@ingve` |
-| [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) | `337 pts` | `@arwt` |
-| [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) | `177 pts` | `@tornikeo` |
-| [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) | `711 pts` | `@ModelForge` |
+| [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | `473 pts` | `@maplet` |
+| [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) | `60 pts` | `@tukHelix` |
+| [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) | `50 pts` | `@zdw` |
+| [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | `163 pts` | `@xhevahir` |
+| [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | `855 pts` | `@cbeuw` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-04 13:21:24 UTC`*
+*Last automated pipeline execution: `2026-12-05 07:23:00 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
