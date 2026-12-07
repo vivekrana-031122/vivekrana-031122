@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | `588 pts` | `@iamjs` |
-| [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | `243 pts` | `@thetrustworthy` |
-| [How fast can you break an elliptic curve?](https://ecdlp.live/) | `119 pts` | `@grittygrease` |
-| [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) | `160 pts` | `@martin_hansen` |
-| [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | `57 pts` | `@gmays` |
+| [The software industry was built on a capability gap that no longer exists](https://blog.con.rs/2026/12/02/capability-gap.html) | `45 pts` | `@conrs` |
+| [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) | `335 pts` | `@fireflysentinel` |
+| [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | `869 pts` | `@iamjs` |
+| [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) | `118 pts` | `@teleforce` |
+| [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) | `119 pts` | `@eatitraw` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-06 20:18:04 UTC`*
+*Last automated pipeline execution: `2026-12-07 07:45:48 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
