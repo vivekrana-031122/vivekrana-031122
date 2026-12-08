@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | `380 pts` | `@acossta` |
-| [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | `650 pts` | `@susam` |
-| [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) | `151 pts` | `@talboren` |
-| [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) | `246 pts` | `@handfuloflight` |
-| [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy) | `37 pts` | `@jlev1` |
+| [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) | `207 pts` | `@maxall4` |
+| [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | `751 pts` | `@ollin` |
+| [Vega](https://www.nianticspatial.com/blog/vega) | `231 pts` | `@lnivlac` |
+| [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | `120 pts` | `@tptacek` |
+| [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) | `587 pts` | `@encyclopedism` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-08 01:47:05 UTC`*
+*Last automated pipeline execution: `2026-12-08 23:27:17 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
