@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [The software industry was built on a capability gap that no longer exists](https://blog.con.rs/2026/12/02/capability-gap.html) | `45 pts` | `@conrs` |
-| [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) | `335 pts` | `@fireflysentinel` |
-| [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) | `869 pts` | `@iamjs` |
-| [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) | `118 pts` | `@teleforce` |
-| [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) | `119 pts` | `@eatitraw` |
+| [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | `380 pts` | `@acossta` |
+| [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | `650 pts` | `@susam` |
+| [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) | `151 pts` | `@talboren` |
+| [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) | `246 pts` | `@handfuloflight` |
+| [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy) | `37 pts` | `@jlev1` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-07 07:45:48 UTC`*
+*Last automated pipeline execution: `2026-12-08 01:47:05 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
