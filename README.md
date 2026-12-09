@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) | `207 pts` | `@maxall4` |
-| [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | `751 pts` | `@ollin` |
-| [Vega](https://www.nianticspatial.com/blog/vega) | `231 pts` | `@lnivlac` |
-| [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | `120 pts` | `@tptacek` |
-| [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) | `587 pts` | `@encyclopedism` |
+| [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) | `356 pts` | `@droidjj` |
+| [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) | `143 pts` | `@datruck` |
+| [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | `1087 pts` | `@ollin` |
+| [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) | `81 pts` | `@azhenley` |
+| [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) | `69 pts` | `@signa11` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-08 23:27:17 UTC`*
+*Last automated pipeline execution: `2026-12-09 10:58:59 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
