@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) | `356 pts` | `@droidjj` |
-| [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) | `143 pts` | `@datruck` |
-| [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | `1087 pts` | `@ollin` |
-| [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) | `81 pts` | `@azhenley` |
-| [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) | `69 pts` | `@signa11` |
+| [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) | `783 pts` | `@charlieok` |
+| [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) | `44 pts` | `@wondersky` |
+| [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) | `79 pts` | `@wondersky` |
+| [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) | `241 pts` | `@akka47` |
+| [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) | `406 pts` | `@ceejayoz` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-09 10:58:59 UTC`*
+*Last automated pipeline execution: `2026-12-10 02:50:12 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
