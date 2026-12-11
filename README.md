@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) | `783 pts` | `@charlieok` |
-| [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) | `44 pts` | `@wondersky` |
-| [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) | `79 pts` | `@wondersky` |
-| [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) | `241 pts` | `@akka47` |
-| [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) | `406 pts` | `@ceejayoz` |
+| [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | `16 pts` | `@lxe` |
+| [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) | `532 pts` | `@gwehrli` |
+| [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) | `107 pts` | `@mlmonkey` |
+| [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) | `293 pts` | `@speckx` |
+| [Evangelion UI](https://www.ff.bio/ui/evangelion) | `484 pts` | `@frownyface` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-10 02:50:12 UTC`*
+*Last automated pipeline execution: `2026-12-11 05:43:44 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
