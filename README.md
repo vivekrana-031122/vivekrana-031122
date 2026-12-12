@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | `16 pts` | `@lxe` |
-| [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) | `532 pts` | `@gwehrli` |
-| [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) | `107 pts` | `@mlmonkey` |
-| [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) | `293 pts` | `@speckx` |
-| [Evangelion UI](https://www.ff.bio/ui/evangelion) | `484 pts` | `@frownyface` |
+| [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | `1285 pts` | `@sfkgtbor` |
+| [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) | `211 pts` | `@rowbin` |
+| [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) | `302 pts` | `@tilt` |
+| [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) | `178 pts` | `@simedw` |
+| [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) | `227 pts` | `@RachelF` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-11 05:43:44 UTC`*
+*Last automated pipeline execution: `2026-12-12 05:43:10 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
