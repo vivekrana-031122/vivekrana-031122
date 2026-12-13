@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | `1285 pts` | `@sfkgtbor` |
-| [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) | `211 pts` | `@rowbin` |
-| [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) | `302 pts` | `@tilt` |
-| [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) | `178 pts` | `@simedw` |
-| [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) | `227 pts` | `@RachelF` |
+| [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) | `377 pts` | `@momentmaker` |
+| [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) | `239 pts` | `@pelican0` |
+| [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | `510 pts` | `@asdfologist` |
+| [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) | `94 pts` | `@sandromaglione` |
+| [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) | `33 pts` | `@gmays` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-12 05:43:10 UTC`*
+*Last automated pipeline execution: `2026-12-13 04:15:43 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
