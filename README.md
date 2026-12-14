@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) | `377 pts` | `@momentmaker` |
-| [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) | `239 pts` | `@pelican0` |
-| [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | `510 pts` | `@asdfologist` |
-| [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) | `94 pts` | `@sandromaglione` |
-| [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) | `33 pts` | `@gmays` |
+| [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431) | `148 pts` | `@cyphar` |
+| [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) | `93 pts` | `@randycupertino` |
+| [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) | `201 pts` | `@lumpa` |
+| [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) | `400 pts` | `@ADevWithAnIdea` |
+| [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) | `184 pts` | `@david927` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-13 04:15:43 UTC`*
+*Last automated pipeline execution: `2026-12-14 03:40:00 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
