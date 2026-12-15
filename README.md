@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431) | `148 pts` | `@cyphar` |
-| [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) | `93 pts` | `@randycupertino` |
-| [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) | `201 pts` | `@lumpa` |
-| [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) | `400 pts` | `@ADevWithAnIdea` |
-| [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) | `184 pts` | `@david927` |
+| [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) | `604 pts` | `@bigwheels` |
+| [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) | `47 pts` | `@bananaflag` |
+| [Skydive](https://openai.com/index/meet-skydive/) | `1416 pts` | `@amima` |
+| [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | `2157 pts` | `@dares2573` |
+| [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/) | `147 pts` | `@weddpros` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-14 03:40:00 UTC`*
+*Last automated pipeline execution: `2026-12-15 09:57:39 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
