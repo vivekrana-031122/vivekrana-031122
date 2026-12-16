@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) | `430 pts` | `@zdw` |
-| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | `1981 pts` | `@edent` |
-| [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | `730 pts` | `@aghuang` |
-| [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | `90 pts` | `@notfried` |
-| [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) | `356 pts` | `@sklargh` |
+| [The End of Anna's Archive](https://annas-archive.gl/) | `1025 pts` | `@jarboot` |
+| [Own Your Phone Initiative](https://www.ownyourphone.org/) | `99 pts` | `@todsacerdoti` |
+| [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | `62 pts` | `@acossta` |
+| [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | `114 pts` | `@MrFinch` |
+| [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) | `100 pts` | `@wondersky` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-16 05:50:30 UTC`*
+*Last automated pipeline execution: `2026-12-16 20:58:09 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
