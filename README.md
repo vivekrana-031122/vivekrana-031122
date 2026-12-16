@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) | `604 pts` | `@bigwheels` |
-| [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) | `47 pts` | `@bananaflag` |
-| [Skydive](https://openai.com/index/meet-skydive/) | `1416 pts` | `@amima` |
-| [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | `2157 pts` | `@dares2573` |
-| [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/) | `147 pts` | `@weddpros` |
+| [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) | `430 pts` | `@zdw` |
+| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | `1981 pts` | `@edent` |
+| [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | `730 pts` | `@aghuang` |
+| [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | `90 pts` | `@notfried` |
+| [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) | `356 pts` | `@sklargh` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-15 09:57:39 UTC`*
+*Last automated pipeline execution: `2026-12-16 05:50:30 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
