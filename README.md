@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | `917 pts` | `@slopinthebag` |
-| [The end of Anna's Archive](https://annas-archive.gl/) | `2720 pts` | `@jarboot` |
-| [Own Your Phone](https://www.ownyourphone.org/) | `898 pts` | `@todsacerdoti` |
-| [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | `252 pts` | `@MarcScott` |
-| [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) | `35 pts` | `@sega_sai` |
+| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | `694 pts` | `@laurex` |
+| [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) | `418 pts` | `@wondersky` |
+| [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) | `216 pts` | `@m0do1` |
+| [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) | `175 pts` | `@chalmovsky` |
+| [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) | `67 pts` | `@attels33` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-17 05:35:28 UTC`*
+*Last automated pipeline execution: `2026-12-17 17:51:48 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
