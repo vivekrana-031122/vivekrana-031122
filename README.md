@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [The End of Anna's Archive](https://annas-archive.gl/) | `1025 pts` | `@jarboot` |
-| [Own Your Phone Initiative](https://www.ownyourphone.org/) | `99 pts` | `@todsacerdoti` |
-| [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | `62 pts` | `@acossta` |
-| [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | `114 pts` | `@MrFinch` |
-| [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) | `100 pts` | `@wondersky` |
+| [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | `917 pts` | `@slopinthebag` |
+| [The end of Anna's Archive](https://annas-archive.gl/) | `2720 pts` | `@jarboot` |
+| [Own Your Phone](https://www.ownyourphone.org/) | `898 pts` | `@todsacerdoti` |
+| [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | `252 pts` | `@MarcScott` |
+| [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) | `35 pts` | `@sega_sai` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-16 20:58:09 UTC`*
+*Last automated pipeline execution: `2026-12-17 05:35:28 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
