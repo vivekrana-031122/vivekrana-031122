@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | `694 pts` | `@laurex` |
-| [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) | `418 pts` | `@wondersky` |
-| [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) | `216 pts` | `@m0do1` |
-| [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) | `175 pts` | `@chalmovsky` |
-| [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) | `67 pts` | `@attels33` |
+| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | `1124 pts` | `@terramex` |
+| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | `1374 pts` | `@laurex` |
+| [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en) | `152 pts` | `@nreece` |
+| [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | `317 pts` | `@mahmoudimus` |
+| [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | `865 pts` | `@wondersky` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-17 17:51:48 UTC`*
+*Last automated pipeline execution: `2026-12-18 04:59:03 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
