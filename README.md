@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | `1124 pts` | `@terramex` |
-| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | `1374 pts` | `@laurex` |
-| [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en) | `152 pts` | `@nreece` |
-| [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | `317 pts` | `@mahmoudimus` |
-| [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | `865 pts` | `@wondersky` |
+| [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) | `697 pts` | `@illo` |
+| [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) | `171 pts` | `@ilkkao` |
+| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | `204 pts` | `@_hmj` |
+| [Anthropic's Rattle Language](https://github.com/anthropics/rattle) | `190 pts` | `@guybedo` |
+| [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo) | `201 pts` | `@chalmovsky` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-18 04:59:03 UTC`*
+*Last automated pipeline execution: `2026-12-18 17:37:17 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
