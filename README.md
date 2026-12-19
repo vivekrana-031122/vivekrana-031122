@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | `183 pts` | `@surprisetalk` |
-| [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | `976 pts` | `@rendx` |
-| [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | `106 pts` | `@cwaffles` |
-| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | `410 pts` | `@giancarlostoro` |
-| [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `78 pts` | `@qwertyforce` |
+| [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) | `164 pts` | `@grej` |
+| [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) | `150 pts` | `@gnabgib` |
+| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | `562 pts` | `@fauigerzigerk` |
+| [Low Tech Webring Directory](https://emreed.net/LowTech_Directory) | `14 pts` | `@ohjeez` |
+| [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | `725 pts` | `@0-day` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-19 04:52:45 UTC`*
+*Last automated pipeline execution: `2026-12-19 16:53:33 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
