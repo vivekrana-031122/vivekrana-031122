@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) | `697 pts` | `@illo` |
-| [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) | `171 pts` | `@ilkkao` |
-| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | `204 pts` | `@_hmj` |
-| [Anthropic's Rattle Language](https://github.com/anthropics/rattle) | `190 pts` | `@guybedo` |
-| [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo) | `201 pts` | `@chalmovsky` |
+| [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | `183 pts` | `@surprisetalk` |
+| [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) | `976 pts` | `@rendx` |
+| [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) | `106 pts` | `@cwaffles` |
+| [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) | `410 pts` | `@giancarlostoro` |
+| [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `78 pts` | `@qwertyforce` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-18 17:37:17 UTC`*
+*Last automated pipeline execution: `2026-12-19 04:52:45 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
