@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) | `79 pts` | `@ethicsNotFound` |
-| [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | `1233 pts` | `@f6v` |
-| [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | `139 pts` | `@aghuang` |
-| [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) | `568 pts` | `@lukasschwab` |
-| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | `273 pts` | `@mwcampbell` |
+| [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | `944 pts` | `@ashbreaker` |
+| [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | `66 pts` | `@aghuang` |
+| [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `253 pts` | `@johndamaia` |
+| [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `397 pts` | `@colinmcd` |
+| [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall) | `97 pts` | `@ibobev` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-20 04:41:45 UTC`*
+*Last automated pipeline execution: `2026-12-20 17:08:00 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
