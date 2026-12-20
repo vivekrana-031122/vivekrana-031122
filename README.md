@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) | `164 pts` | `@grej` |
-| [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her) | `150 pts` | `@gnabgib` |
-| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | `562 pts` | `@fauigerzigerk` |
-| [Low Tech Webring Directory](https://emreed.net/LowTech_Directory) | `14 pts` | `@ohjeez` |
-| [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) | `725 pts` | `@0-day` |
+| [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) | `79 pts` | `@ethicsNotFound` |
+| [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | `1233 pts` | `@f6v` |
+| [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) | `139 pts` | `@aghuang` |
+| [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) | `568 pts` | `@lukasschwab` |
+| [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) | `273 pts` | `@mwcampbell` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-19 16:53:33 UTC`*
+*Last automated pipeline execution: `2026-12-20 04:41:45 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
