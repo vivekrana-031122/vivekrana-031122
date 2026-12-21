@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | `944 pts` | `@ashbreaker` |
-| [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) | `66 pts` | `@aghuang` |
-| [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `253 pts` | `@johndamaia` |
-| [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `397 pts` | `@colinmcd` |
-| [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall) | `97 pts` | `@ibobev` |
+| [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) | `761 pts` | `@v_e_r_n_e` |
+| [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) | `374 pts` | `@zanek` |
+| [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | `127 pts` | `@nreece` |
+| [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) | `45 pts` | `@el_io` |
+| [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | `586 pts` | `@sdko` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-20 17:08:00 UTC`*
+*Last automated pipeline execution: `2026-12-21 05:12:06 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
