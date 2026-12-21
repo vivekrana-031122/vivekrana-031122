@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) | `761 pts` | `@v_e_r_n_e` |
-| [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) | `374 pts` | `@zanek` |
-| [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | `127 pts` | `@nreece` |
-| [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) | `45 pts` | `@el_io` |
-| [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | `586 pts` | `@sdko` |
+| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | `487 pts` | `@_hmj` |
+| [Pi Roam](https://pi.dev/roam) | `498 pts` | `@warthog` |
+| [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | `205 pts` | `@xnx` |
+| [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) | `159 pts` | `@mudkipdev` |
+| [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) | `48 pts` | `@antimora` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-21 05:12:06 UTC`*
+*Last automated pipeline execution: `2026-12-21 20:59:10 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
