@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) | `1577 pts` | `@ubutler` |
-| [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) | `379 pts` | `@0xbadcafebee` |
-| [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | `397 pts` | `@tocariimaa` |
-| [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | `26 pts` | `@hoodied` |
-| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | `1110 pts` | `@_hmj` |
+| [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | `721 pts` | `@notfried` |
+| [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) | `145 pts` | `@garygitton` |
+| [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/) | `46 pts` | `@mushstory` |
+| [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764) | `381 pts` | `@Topfi` |
+| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | `1535 pts` | `@hoodied` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-22 06:28:10 UTC`*
+*Last automated pipeline execution: `2026-12-22 19:06:09 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
