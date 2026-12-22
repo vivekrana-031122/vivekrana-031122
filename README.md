@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | `487 pts` | `@_hmj` |
-| [Pi Roam](https://pi.dev/roam) | `498 pts` | `@warthog` |
-| [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) | `205 pts` | `@xnx` |
-| [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) | `159 pts` | `@mudkipdev` |
-| [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) | `48 pts` | `@antimora` |
+| ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) | `1577 pts` | `@ubutler` |
+| [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) | `379 pts` | `@0xbadcafebee` |
+| [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | `397 pts` | `@tocariimaa` |
+| [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | `26 pts` | `@hoodied` |
+| [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | `1110 pts` | `@_hmj` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-21 20:59:10 UTC`*
+*Last automated pipeline execution: `2026-12-22 06:28:10 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
