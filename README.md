@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) | `1294 pts` | `@iamronaldo` |
-| [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/) | `46 pts` | `@pentagrama` |
-| [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) | `668 pts` | `@surprisetalk` |
-| [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | `1411 pts` | `@notfried` |
-| [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) | `24 pts` | `@BOOSTERHIDROGEN` |
+| [Shellvetica](https://eieio.games/shellvetica/) | `330 pts` | `@samwho` |
+| [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | `52 pts` | `@hubraumhugo` |
+| [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | `149 pts` | `@solaarphunk` |
+| [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | `240 pts` | `@erfanzar` |
+| [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) | `1498 pts` | `@cik` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-23 05:46:02 UTC`*
+*Last automated pipeline execution: `2026-12-23 18:55:02 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
