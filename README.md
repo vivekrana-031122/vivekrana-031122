@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | `721 pts` | `@notfried` |
-| [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) | `145 pts` | `@garygitton` |
-| [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/) | `46 pts` | `@mushstory` |
-| [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764) | `381 pts` | `@Topfi` |
-| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | `1535 pts` | `@hoodied` |
+| [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) | `1294 pts` | `@iamronaldo` |
+| [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/) | `46 pts` | `@pentagrama` |
+| [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) | `668 pts` | `@surprisetalk` |
+| [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | `1411 pts` | `@notfried` |
+| [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8) | `24 pts` | `@BOOSTERHIDROGEN` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-22 19:06:09 UTC`*
+*Last automated pipeline execution: `2026-12-23 05:46:02 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
