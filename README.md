@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Shellvetica](https://eieio.games/shellvetica/) | `330 pts` | `@samwho` |
-| [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | `52 pts` | `@hubraumhugo` |
-| [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) | `149 pts` | `@solaarphunk` |
-| [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | `240 pts` | `@erfanzar` |
-| [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) | `1498 pts` | `@cik` |
+| [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | `275 pts` | `@frabjoused` |
+| [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | `567 pts` | `@carnevalem` |
+| [Shellvetica](https://eieio.games/shellvetica/) | `1002 pts` | `@samwho` |
+| [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) | `74 pts` | `@rbanffy` |
+| [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) | `352 pts` | `@seizethecheese` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-23 18:55:02 UTC`*
+*Last automated pipeline execution: `2026-12-24 05:49:20 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
