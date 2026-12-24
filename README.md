@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | `275 pts` | `@frabjoused` |
-| [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | `567 pts` | `@carnevalem` |
-| [Shellvetica](https://eieio.games/shellvetica/) | `1002 pts` | `@samwho` |
-| [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) | `74 pts` | `@rbanffy` |
-| [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) | `352 pts` | `@seizethecheese` |
+| [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | `234 pts` | `@trollied` |
+| [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | `48 pts` | `@jorispeeters` |
+| [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | `57 pts` | `@Jimmc414` |
+| [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | `381 pts` | `@jacquesm` |
+| [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | `17 pts` | `@abalashov` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-24 05:49:20 UTC`*
+*Last automated pipeline execution: `2026-12-24 18:37:18 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
