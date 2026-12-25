@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | `1296 pts` | `@jorispeeters` |
-| [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) | `72 pts` | `@nithinbekal` |
-| [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | `882 pts` | `@abalashov` |
-| [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | `431 pts` | `@amlweems` |
-| [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) | `54 pts` | `@deepspace` |
+| [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) | `348 pts` | `@aendruk` |
+| [Inference Cooperative is AI under users' control](https://docs.inference.coop/) | `118 pts` | `@ntnsndr` |
+| [The Grug Brained Developer (2022)](https://grugbrain.dev/) | `430 pts` | `@tosh` |
+| [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | `136 pts` | `@dmitriisn` |
+| [Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web](https://freenet.org/about/news/freenet-1-0/) | `9 pts` | `@theanonymousone` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-25 05:40:02 UTC`*
+*Last automated pipeline execution: `2026-12-25 18:37:53 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
