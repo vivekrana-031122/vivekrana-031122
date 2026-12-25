@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | `234 pts` | `@trollied` |
-| [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | `48 pts` | `@jorispeeters` |
-| [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | `57 pts` | `@Jimmc414` |
-| [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | `381 pts` | `@jacquesm` |
-| [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | `17 pts` | `@abalashov` |
+| [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | `1296 pts` | `@jorispeeters` |
+| [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) | `72 pts` | `@nithinbekal` |
+| [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | `882 pts` | `@abalashov` |
+| [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | `431 pts` | `@amlweems` |
+| [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) | `54 pts` | `@deepspace` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-24 18:37:18 UTC`*
+*Last automated pipeline execution: `2026-12-25 05:40:02 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
