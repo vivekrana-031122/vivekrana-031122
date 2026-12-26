@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) | `896 pts` | `@theanonymousone` |
-| [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) | `275 pts` | `@floweronthehill` |
-| [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) | `45 pts` | `@rbanffy` |
-| [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) | `174 pts` | `@czottmann` |
-| [Inference Cooperative](https://docs.inference.coop/) | `329 pts` | `@ntnsndr` |
+| [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | `157 pts` | `@ksec` |
+| [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) | `375 pts` | `@thelamer` |
+| [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq) | `42 pts` | `@dwm` |
+| [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) | `218 pts` | `@Betelbuddy` |
+| [We are investigating a security incident affecting the Gem platform](https://status.gem.com) | `62 pts` | `@jequals5` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-26 05:35:12 UTC`*
+*Last automated pipeline execution: `2026-12-26 17:36:21 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
