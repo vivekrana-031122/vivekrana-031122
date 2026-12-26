@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) | `348 pts` | `@aendruk` |
-| [Inference Cooperative is AI under users' control](https://docs.inference.coop/) | `118 pts` | `@ntnsndr` |
-| [The Grug Brained Developer (2022)](https://grugbrain.dev/) | `430 pts` | `@tosh` |
-| [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | `136 pts` | `@dmitriisn` |
-| [Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web](https://freenet.org/about/news/freenet-1-0/) | `9 pts` | `@theanonymousone` |
+| [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) | `896 pts` | `@theanonymousone` |
+| [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) | `275 pts` | `@floweronthehill` |
+| [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) | `45 pts` | `@rbanffy` |
+| [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) | `174 pts` | `@czottmann` |
+| [Inference Cooperative](https://docs.inference.coop/) | `329 pts` | `@ntnsndr` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-25 18:37:53 UTC`*
+*Last automated pipeline execution: `2026-12-26 05:35:12 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
