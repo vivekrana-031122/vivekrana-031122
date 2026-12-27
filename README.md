@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | `909 pts` | `@ksec` |
-| [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | `121 pts` | `@ndr` |
-| [New Model Decay](https://jeremycai.com/writing/new-model-decay) | `13 pts` | `@jjeremycai` |
-| [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) | `16 pts` | `@gmays` |
-| [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) | `1519 pts` | `@thelamer` |
+| [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | `185 pts` | `@acossta` |
+| [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) | `388 pts` | `@quantumauditlab` |
+| [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | `104 pts` | `@joshstrange` |
+| [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) | `163 pts` | `@_mpn_` |
+| [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) | `39 pts` | `@matthewmatthew` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-27 05:26:43 UTC`*
+*Last automated pipeline execution: `2026-12-27 17:57:31 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
