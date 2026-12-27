@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | `157 pts` | `@ksec` |
-| [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) | `375 pts` | `@thelamer` |
-| [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq) | `42 pts` | `@dwm` |
-| [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) | `218 pts` | `@Betelbuddy` |
-| [We are investigating a security incident affecting the Gem platform](https://status.gem.com) | `62 pts` | `@jequals5` |
+| [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) | `909 pts` | `@ksec` |
+| [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | `121 pts` | `@ndr` |
+| [New Model Decay](https://jeremycai.com/writing/new-model-decay) | `13 pts` | `@jjeremycai` |
+| [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) | `16 pts` | `@gmays` |
+| [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) | `1519 pts` | `@thelamer` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-26 17:36:21 UTC`*
+*Last automated pipeline execution: `2026-12-27 05:26:43 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
