@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | `185 pts` | `@acossta` |
-| [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) | `388 pts` | `@quantumauditlab` |
-| [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | `104 pts` | `@joshstrange` |
-| [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) | `163 pts` | `@_mpn_` |
-| [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) | `39 pts` | `@matthewmatthew` |
+| [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) | `332 pts` | `@cwaffles` |
+| [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | `115 pts` | `@pavel_lishin` |
+| [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | `1292 pts` | `@joshstrange` |
+| [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | `722 pts` | `@stefan_` |
+| [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) | `32 pts` | `@ircompute` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-27 17:57:31 UTC`*
+*Last automated pipeline execution: `2026-12-28 05:55:14 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
