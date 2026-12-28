@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) | `332 pts` | `@cwaffles` |
-| [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | `115 pts` | `@pavel_lishin` |
-| [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | `1292 pts` | `@joshstrange` |
-| [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | `722 pts` | `@stefan_` |
-| [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) | `32 pts` | `@ircompute` |
+| [Time to DeClaude](https://de-claude.net/) | `495 pts` | `@hdjY28` |
+| [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) | `345 pts` | `@LawnGnome` |
+| [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) | `286 pts` | `@prototo3` |
+| [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | `174 pts` | `@ChrisArchitect` |
+| [Claymation with Three.js](https://github.com/fournarin/claymation) | `485 pts` | `@_doctor_love` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-28 05:55:14 UTC`*
+*Last automated pipeline execution: `2026-12-28 22:16:50 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
