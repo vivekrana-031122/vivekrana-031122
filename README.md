@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Time to DeClaude](https://de-claude.net/) | `495 pts` | `@hdjY28` |
-| [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) | `345 pts` | `@LawnGnome` |
-| [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) | `286 pts` | `@prototo3` |
-| [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | `174 pts` | `@ChrisArchitect` |
-| [Claymation with Three.js](https://github.com/fournarin/claymation) | `485 pts` | `@_doctor_love` |
+| [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | `378 pts` | `@matthieu_bl` |
+| [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/) | `27 pts` | `@the-mitr` |
+| [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) | `42 pts` | `@frostbyte64` |
+| [Claymation with Three.js](https://github.com/fournarin/claymation) | `775 pts` | `@_doctor_love` |
+| [Humane](https://www.yanirnulman.com/humane) | `154 pts` | `@jxmorris12` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-28 22:16:50 UTC`*
+*Last automated pipeline execution: `2026-12-29 06:53:57 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
