@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | `378 pts` | `@matthieu_bl` |
-| [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/) | `27 pts` | `@the-mitr` |
-| [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123) | `42 pts` | `@frostbyte64` |
-| [Claymation with Three.js](https://github.com/fournarin/claymation) | `775 pts` | `@_doctor_love` |
-| [Humane](https://www.yanirnulman.com/humane) | `154 pts` | `@jxmorris12` |
+| [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | `1159 pts` | `@acossta` |
+| [Europe's Electricity, Live](https://380kv.eu/) | `295 pts` | `@plurby` |
+| [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0) | `31 pts` | `@slyrus` |
+| [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | `300 pts` | `@CostasSarantino` |
+| [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) | `611 pts` | `@g0xA52A2A` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-29 06:53:57 UTC`*
+*Last automated pipeline execution: `2026-12-29 19:50:28 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
