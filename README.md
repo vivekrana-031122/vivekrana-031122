@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | `1159 pts` | `@acossta` |
-| [Europe's Electricity, Live](https://380kv.eu/) | `295 pts` | `@plurby` |
-| [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0) | `31 pts` | `@slyrus` |
-| [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | `300 pts` | `@CostasSarantino` |
-| [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) | `611 pts` | `@g0xA52A2A` |
+| [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | `946 pts` | `@MrFinch` |
+| [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `449 pts` | `@ex-aws-dude` |
+| [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | `1617 pts` | `@acossta` |
+| [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) | `49 pts` | `@LelouBil` |
+| [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | `218 pts` | `@notfried` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-29 19:50:28 UTC`*
+*Last automated pipeline execution: `2026-12-30 05:57:30 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
