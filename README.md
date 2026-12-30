@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | `946 pts` | `@MrFinch` |
-| [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `449 pts` | `@ex-aws-dude` |
-| [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | `1617 pts` | `@acossta` |
-| [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) | `49 pts` | `@LelouBil` |
-| [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | `218 pts` | `@notfried` |
+| [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | `476 pts` | `@frabjoused` |
+| [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | `298 pts` | `@jonathanhuang` |
+| [Embracing USB-C](https://chuck.is/usb-c/) | `144 pts` | `@speckx` |
+| [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | `950 pts` | `@amarlearning` |
+| [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | `132 pts` | `@idempotent_` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-30 05:57:30 UTC`*
+*Last automated pipeline execution: `2026-12-30 19:21:21 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
