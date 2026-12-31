@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | `476 pts` | `@frabjoused` |
-| [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | `298 pts` | `@jonathanhuang` |
-| [Embracing USB-C](https://chuck.is/usb-c/) | `144 pts` | `@speckx` |
-| [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | `950 pts` | `@amarlearning` |
-| [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | `132 pts` | `@idempotent_` |
+| [Request Your Claude Data](https://declauding.org/) | `129 pts` | `@leventhorizon` |
+| [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) | `466 pts` | `@jacobedawson` |
+| [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi) | `55 pts` | `@galshaya` |
+| [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | `1046 pts` | `@frabjoused` |
+| [Computer, Please](https://computerplease.dev/) | `114 pts` | `@handfuloflight` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-30 19:21:21 UTC`*
+*Last automated pipeline execution: `2026-12-31 05:58:13 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
