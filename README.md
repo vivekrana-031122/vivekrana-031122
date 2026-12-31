@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Request Your Claude Data](https://declauding.org/) | `129 pts` | `@leventhorizon` |
-| [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) | `466 pts` | `@jacobedawson` |
-| [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi) | `55 pts` | `@galshaya` |
-| [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | `1046 pts` | `@frabjoused` |
-| [Computer, Please](https://computerplease.dev/) | `114 pts` | `@handfuloflight` |
+| [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers) | `194 pts` | `@saaaaaam` |
+| [River-1-Base (2.66T-parameter open-weight model)](https://river.ai/river-1-base) | `48 pts` | `@jasondavies` |
+| [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | `1035 pts` | `@ff00rr` |
+| [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) | `339 pts` | `@ajbt200128` |
+| [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | `88 pts` | `@SJMG` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-31 05:58:13 UTC`*
+*Last automated pipeline execution: `2026-12-31 19:44:13 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
