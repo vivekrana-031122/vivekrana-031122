@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) | `193 pts` | `@rzk` |
-| [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | `754 pts` | `@jasondavies` |
-| [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) | `45 pts` | `@momentmaker` |
-| [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) | `32 pts` | `@Curiositry` |
-| [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) | `48 pts` | `@saikatsg` |
+| [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) | `288 pts` | `@lasajar` |
+| [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array) | `122 pts` | `@gidellav` |
+| [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) | `690 pts` | `@michalc` |
+| [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) | `207 pts` | `@lokicik` |
+| [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413) | `78 pts` | `@smsm42` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2027-01-01 06:27:13 UTC`*
+*Last automated pipeline execution: `2027-01-01 19:42:59 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
