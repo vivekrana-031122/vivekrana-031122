@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers) | `194 pts` | `@saaaaaam` |
-| [River-1-Base (2.66T-parameter open-weight model)](https://river.ai/river-1-base) | `48 pts` | `@jasondavies` |
-| [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | `1035 pts` | `@ff00rr` |
-| [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) | `339 pts` | `@ajbt200128` |
-| [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | `88 pts` | `@SJMG` |
+| [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) | `193 pts` | `@rzk` |
+| [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | `754 pts` | `@jasondavies` |
+| [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) | `45 pts` | `@momentmaker` |
+| [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) | `32 pts` | `@Curiositry` |
+| [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) | `48 pts` | `@saikatsg` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2026-12-31 19:44:13 UTC`*
+*Last automated pipeline execution: `2027-01-01 06:27:13 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
