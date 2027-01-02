@@ -123,17 +123,17 @@ This section is automatically updated by a **GitHub Actions runner** that execut
 #### 📰 Trending Tech Headlines (Scraped from Hacker News)
 | Headline | Score | Scraped By |
 | :--- | :---: | :---: |
-| [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) | `288 pts` | `@lasajar` |
-| [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array) | `122 pts` | `@gidellav` |
-| [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) | `690 pts` | `@michalc` |
-| [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) | `207 pts` | `@lokicik` |
-| [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413) | `78 pts` | `@smsm42` |
+| [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) | `270 pts` | `@loganfrederick` |
+| [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build) | `54 pts` | `@virgilvox` |
+| [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) | `430 pts` | `@newswangerd` |
+| [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) | `144 pts` | `@simonw` |
+| [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) | `752 pts` | `@lasajar` |
 
 <p align="center">
   <img src="scraped_activity.svg" alt="Scraper Activity Monitor" width="480"/>
 </p>
 
-*Last automated pipeline execution: `2027-01-01 19:42:59 UTC`*
+*Last automated pipeline execution: `2027-01-02 05:49:31 UTC`*
 <!-- DASHBOARD_END -->
 
 ---
